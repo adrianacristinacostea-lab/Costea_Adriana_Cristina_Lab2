@@ -1,15 +1,17 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+﻿using Costea_Adriana_Cristina_Lab2.Data;
+using Costea_Adriana_Cristina_Lab2.Models;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using Costea_Adriana_Cristina_Lab2.Data;
-using Costea_Adriana_Cristina_Lab2.Models;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
 
 namespace Costea_Adriana_Cristina_Lab2.Pages.Books
 {
+    [Authorize(Roles = "Admin")]
     public class CreateModel : BookCategoriesPageModel
     {
         private readonly Costea_Adriana_Cristina_Lab2.Data.Costea_Adriana_Cristina_Lab2Context _context;
